@@ -1,5 +1,5 @@
-# HPDM182: Statistics in Health Sciences for Assignment 2
-# Author: Kayleigh Haydock
+# HPDM182: Statistics in Health Sciences
+# Author: KSH
 # Created: 01/12/25
 # Last Updated: 09/01/26
 
@@ -31,7 +31,7 @@ head(data)
 str(data)
 
 # View the actual CSV file within R Studio
-View(data)
+# View(data)
 
 
 # ------------------------------------------------------------------------------
@@ -288,7 +288,8 @@ table1 <- data_analysis %>%
 
 table1
 
-
+# Save the summary table above as a CSV file
+write.csv(table1, "plots/data_description.csv", row.names = FALSE)
 
 # Table of n, diagnosis rate, and PSA raw and PSA log summaries by ethnicity
 ethnicity_summary <- data_analysis %>%
@@ -777,7 +778,7 @@ conf_m3b_epi <- conf_m3b[c(2, 1), c(2, 1)]
 epi.tests(conf_m3b_epi)
 
 --------------------------------------------------------------------------------
-######### KH FURTHER TESTING 11/12
+######### ADDITIONAL INVESTIGATIONS
 # Men with cancer were older and had higher PSA values on average than those 
 # without cancer.
 --------------------------------------------------------------------------------
