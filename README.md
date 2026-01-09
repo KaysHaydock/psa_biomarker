@@ -148,10 +148,8 @@ Packages used:
 Theme:
 - Exeter ggplot theme sourced from:
   - `https://raw.githubusercontent.com/hdg204/exeteR/main/ex_theme.R`
-  - SHA-1: `4cde8b3376a49dae74de974ae8820f4bc98e41e5`
 
 
-The script will generate plots and summary outputs in the `plots/` folder.
 
 ## Author
 Kayleigh Haydock  
