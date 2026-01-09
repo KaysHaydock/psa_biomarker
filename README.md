@@ -1,4 +1,4 @@
-# HPDM182 Assignment 2: PSA as a Biomarker for Prostate Cancer Diagnosis
+# PSA as a Biomarker for Prostate Cancer Diagnosis
 
 This repository contains an R workflow for analysing the effectiveness of prostate-specific antigen (PSA) as a biomarker for prostate cancer diagnosis using a provided synthetic clinical dataset. The analysis focuses on (1) descriptive comparisons across ethnic groups, (2) regression modelling of PSA as a predictor of diagnosis with performance metrics, and (3) assessment of effect modification (moderation) by ethnicity, with a sensitivity analysis including family history.
 
