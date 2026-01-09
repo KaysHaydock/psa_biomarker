@@ -71,7 +71,7 @@ Performance:
 Sensitivity model:
 - **Model 3b:** `Diagnosed ~ log2_PSA * Family_History + Age + Ethnicity`
 
-## Key results (from console output)
+## Key results
 
 ### Ethnicity differences in PSA
 - Kruskal–Wallis test (PSA by ethnicity):  
