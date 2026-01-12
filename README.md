@@ -4,7 +4,6 @@ This repository contains an R workflow for analysing the effectiveness of prosta
 
 ## Project overview
 
-The analysis follows the HPDM182 Assignment 2 brief and uses:
 - Exploratory data visualisation (PSA, log2(PSA), age, BMI, Townsend index)
 - Ethnicity-stratified descriptive summaries and statistical comparison
 - Linear & Logistic regression models with ROC/AUC assessment
